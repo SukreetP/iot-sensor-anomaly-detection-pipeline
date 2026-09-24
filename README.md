@@ -25,5 +25,3 @@ In another terminal:
 ```bash
 python src/sensor_simulator.py
 ```
-
-API docs: `http://127.0.0.1:8000/docs`
